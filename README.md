@@ -1,16 +1,14 @@
-## Hi there 👋
+![banner](banner-1500x500.jpg)
 
-<!--
-**miogrock/miogrock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mio
 
-Here are some ideas to get you started:
+Personal quant with AI: think it, then run it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I wrangle open-source models, retrieval, and documents that would rather stay messy. Frontier tech and current affairs? Always. Motivational posters? I'll pass.
+
+If I write something here, it's because I'm trying to make a one-person setup actually work—not because I have a tip for you. I don't.
+
+
+
+
+
